@@ -21,7 +21,7 @@ Ich arbeite gerne daran, reale Infrastruktur-Aufgaben, Homelab-Setups und frühe
 
 - **Infrastruktur & Linux:** Enterprise-Linux-Administration, Rechenzentrumsbetrieb, Docker & Docker Compose, Nginx / Reverse Proxies, Unraid-Homelab
 - **CI/CD & Automatisierung:** GitLab-CI/CD-Pipelines, Git-Workflows, Windows Server, Active Directory, PowerShell- & Bash-Scripting
-- **Entwicklung & Prototyping:** C++-Grundlagen, HTML5 / JavaScript (Phaser 3, Electron)
+- **Entwicklung & Prototyping:** C++-Grundlagen, TypeScript & React (Vite, Tailwind CSS, PWA), HTML5 / JavaScript (Phaser 3, Electron)
 - **AI-Assisted Engineering:** Strukturiertes Prototyping, Modernisierung von Legacy-Code und kritische Einordnung von KI-Werkzeugen
 
 ---
@@ -30,6 +30,8 @@ Ich arbeite gerne daran, reale Infrastruktur-Aufgaben, Homelab-Setups und frühe
 
 | Repository | Beschreibung | Stack |
 | :--- | :--- | :--- |
+| [**dart-scorer**](https://github.com/ChaotGamer13/dart-scorer) | Offline-fähiger X01- & Cricket-Dart-Scorer für Desktop-Browser und Android (PWA) – konsolidiert aus eigener C++/Qt-Spiellogik und moderner Turnier-Web-UI | React, TypeScript, Vite, PWA |
+| [**self-hosted-blueprints**](https://github.com/ChaotGamer13/self-hosted-blueprints) | Reproduzierbare Self-Hosted-Infrastruktur-Blueprints, Docker-Compose-Stacks und Hardware-Passthrough-Guides (u. a. ADS-B / Flightradar24-Feeder) | Docker Compose, Linux, Unraid, RTL-SDR |
 | [**treasure-hunter**](https://github.com/ChaotGamer13/treasure-hunter) | Lokales 2–4-Spieler-Arcade-Spiel – portiert von einem Java/Greenfoot-Schulprojekt (2019/2020) nach HTML5/Phaser 3 und als Windows-Desktop-App paketiert | Java, Phaser 3, Electron |
 | [**ai-engineering-log**](https://github.com/ChaotGamer13/ai-engineering-log) | Zweisprachige Fallstudien & Erfahrungsberichte über Arbeitsweise, Stärken und Grenzen KI-gestützter Entwicklung | Markdown, KI-Workflows |
 | [**cpp-fundamentals**](https://github.com/ChaotGamer13/cpp-fundamentals) | Kuratierte Sammlung von 10 Konsolenprogrammen als Lernkurve meiner C++-Grundlagen aus der Ausbildung | C++, Visual Studio |
