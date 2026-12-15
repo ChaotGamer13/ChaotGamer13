@@ -2,17 +2,26 @@
 
 # Hi there, I'm ChaotGamer13 👋
 
-IT Specialist for System Integration (*Fachinformatiker für Systemintegration*) with a strong focus on **containerized infrastructure, self-hosted services, and practical software tooling**.
+**Datacenter Engineer** & IT Specialist for System Integration (*Fachinformatiker für Systemintegration*) with a strong focus on **Linux infrastructure, containerized workloads, CI/CD workflows, and practical software tooling**.
 
-I enjoy turning real-world infrastructure challenges, homelab setups, and nostalgic programming projects into clean, reproducible, and well-documented repositories—increasingly exploring how modern AI tools can accelerate engineering workflows without replacing solid architectural judgment.
+I enjoy turning real-world infrastructure challenges, homelab setups, and nostalgic programming projects into clean, reproducible, and well-documented repositories—while actively exploring how modern AI tools can accelerate engineering workflows without replacing solid architectural judgment.
+
+---
+
+## 🏅 Role & Certifications
+
+- **Current Role:** Datacenter Engineer (*Fachinformatiker für Systemintegration*)
+- **Certifications:**
+  - **GitLab Certified**
+  - **Red Hat Certified System Administrator (RHCSA)** — *in progress*
 
 ---
 
 ## 🛠️ Focus Areas & Tech Stack
 
-- **Infrastructure & Self-Hosting:** Linux Servers, Docker & Docker Compose, Nginx / Reverse Proxies, Unraid Homelab
-- **Systems & Automation:** Windows Server, Active Directory, PowerShell, Bash, Networking & Security Basics
-- **Development & Prototyping:** C++ Fundamentals, HTML5 / JavaScript (Phaser 3, Electron), Git & GitHub Workflows
+- **Infrastructure & Linux:** Enterprise Linux Administration, Datacenter Operations, Docker & Docker Compose, Nginx / Reverse Proxies, Unraid Homelab
+- **CI/CD & Automation:** GitLab CI/CD Pipelines, Git Workflows, Windows Server, Active Directory, PowerShell & Bash Scripting
+- **Development & Prototyping:** C++ Fundamentals, HTML5 / JavaScript (Phaser 3, Electron)
 - **AI-Assisted Engineering:** Structured prototyping, legacy code modernization, and critical evaluation of AI tooling
 
 ---
