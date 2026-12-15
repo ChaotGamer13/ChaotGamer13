@@ -2,17 +2,26 @@
 
 # Hallo, ich bin ChaotGamer13 👋
 
-Fachinformatiker für Systemintegration mit Schwerpunkt auf **containerisierter Infrastruktur, Self-Hosting und praxisnahen Automatisierungs- und Software-Lösungen**.
+**Datacenter Engineer** & Fachinformatiker für Systemintegration mit Schwerpunkt auf **Linux-Infrastruktur, containerisierten Workloads, CI/CD-Workflows und praxisnahen Automatisierungs- und Software-Lösungen**.
 
 Ich arbeite gerne daran, reale Infrastruktur-Aufgaben, Homelab-Setups und frühere Programmierprojekte in saubere, nachvollziehbare und gut dokumentierte Repositories zu überführen – und untersuche dabei gezielt, wie moderne KI-Tools Entwicklungsprozesse beschleunigen können, ohne menschliche Architektur- und Qualitätskontrolle zu ersetzen.
 
 ---
 
+## 🏅 Rolle & Zertifizierungen
+
+- **Aktuelle Rolle:** Datacenter Engineer (*Fachinformatiker für Systemintegration*)
+- **Zertifizierungen:**
+  - **GitLab Certified**
+  - **Red Hat Certified System Administrator (RHCSA)** — *in Vorbereitung*
+
+---
+
 ## 🛠️ Schwerpunkte & Tech-Stack
 
-- **Infrastruktur & Self-Hosting:** Linux-Server, Docker & Docker Compose, Nginx / Reverse Proxies, Unraid-Homelab
-- **Systeme & Automatisierung:** Windows Server, Active Directory, PowerShell, Bash, Netzwerk- & Sicherheitsgrundlagen
-- **Entwicklung & Prototyping:** C++-Grundlagen, HTML5 / JavaScript (Phaser 3, Electron), Git- & GitHub-Workflows
+- **Infrastruktur & Linux:** Enterprise-Linux-Administration, Rechenzentrumsbetrieb, Docker & Docker Compose, Nginx / Reverse Proxies, Unraid-Homelab
+- **CI/CD & Automatisierung:** GitLab-CI/CD-Pipelines, Git-Workflows, Windows Server, Active Directory, PowerShell- & Bash-Scripting
+- **Entwicklung & Prototyping:** C++-Grundlagen, HTML5 / JavaScript (Phaser 3, Electron)
 - **AI-Assisted Engineering:** Strukturiertes Prototyping, Modernisierung von Legacy-Code und kritische Einordnung von KI-Werkzeugen
 
 ---
