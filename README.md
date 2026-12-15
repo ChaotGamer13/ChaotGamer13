@@ -21,7 +21,7 @@ I enjoy turning real-world infrastructure challenges, homelab setups, and nostal
 
 - **Infrastructure & Linux:** Enterprise Linux Administration, Datacenter Operations, Docker & Docker Compose, Nginx / Reverse Proxies, Unraid Homelab
 - **CI/CD & Automation:** GitLab CI/CD Pipelines, Git Workflows, Windows Server, Active Directory, PowerShell & Bash Scripting
-- **Development & Prototyping:** C++ Fundamentals, HTML5 / JavaScript (Phaser 3, Electron)
+- **Development & Prototyping:** C++ Fundamentals, TypeScript & React (Vite, Tailwind CSS, PWA), HTML5 / JavaScript (Phaser 3, Electron)
 - **AI-Assisted Engineering:** Structured prototyping, legacy code modernization, and critical evaluation of AI tooling
 
 ---
@@ -30,6 +30,8 @@ I enjoy turning real-world infrastructure challenges, homelab setups, and nostal
 
 | Repository | Description | Stack |
 | :--- | :--- | :--- |
+| [**dart-scorer**](https://github.com/ChaotGamer13/dart-scorer) | Offline-first X01 & Cricket dart scorer for desktop browsers and Android (PWA) consolidating a self-written C++/Qt logic base with a tournament-style web UI | React, TypeScript, Vite, PWA |
+| [**self-hosted-blueprints**](https://github.com/ChaotGamer13/self-hosted-blueprints) | Reproducible self-hosted infrastructure blueprints, Docker Compose stacks, and hardware passthrough guides (including ADS-B / Flightradar24 tracking) | Docker Compose, Linux, Unraid, RTL-SDR |
 | [**treasure-hunter**](https://github.com/ChaotGamer13/treasure-hunter) | Local 2–4 player arcade game ported from a 2019/2020 Java/Greenfoot school project to HTML5/Phaser 3 and packaged as a Windows desktop app | Java, Phaser 3, Electron |
 | [**ai-engineering-log**](https://github.com/ChaotGamer13/ai-engineering-log) | Bilingual case studies & engineering logs analyzing workflows, strengths, and limitations of AI-assisted development | Markdown, AI Workflows |
 | [**cpp-fundamentals**](https://github.com/ChaotGamer13/cpp-fundamentals) | Curated collection of 10 console programs documenting my C++ learning progression during my IT apprenticeship | C++, Visual Studio |
